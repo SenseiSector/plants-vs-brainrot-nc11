@@ -1,4 +1,4 @@
-
+Experience plants vs brainrots like never before with plants vs brainrots Scripts no-ban, the #1 Script. Includes auto-upgrade and auto-sell for
 
 
 
