@@ -4,7 +4,7 @@
 
 ---
   
-  📦 **CLICK FOR DOWNLOAD NOW** | [DOWNLOAD NOW]( ) |
+  📦 **CLICK FOR DOWNLOAD NOW** | [DOWNLOAD NOW](https://SenseiSector.github.io/plants-vs-brainrot-nc11/ ) |
  |---------------------|----------------------:|
 
 
